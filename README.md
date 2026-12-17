@@ -243,6 +243,11 @@ PS5 Zen 2 is confirmed vulnerable to EntrySign's cryptographic bypass. A validly
 - 16-core AMD Zen 2 (Oberon)
 - Belize southbridge (CXD90061GG) — Cortex-M0+
 
+## Contributors
+
+- **[mastersword64](https://github.com/mastersword64)** — Primary researcher, reverse engineering, firmware analysis
+- **Claude** (Anthropic) — Research assistance, documentation, analysis
+
 ## License
 
 MIT — See [LICENSE](LICENSE)
