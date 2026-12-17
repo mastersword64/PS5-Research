@@ -1,8 +1,6 @@
 # PS5 NPT (Nested Page Table) Dump — FW 6.02
 
-Dumped via mailbox GETINFO + gascan on 2026-12-10.
-
-## VMCB State (via mailbox GETINFO cmd 3)
+## VMCB State
 
 ```
 R14 (VMCB HV VA) = 0x446b95059000
@@ -25,7 +23,7 @@ VMCB fields:
   +0x548 GUEST_CR4              = 0x340ee0
   +0x550 GUEST_CR3              = 0x08e4c000
   +0x558 GUEST_CR0              = 0x80050033
-  +0x578 GUEST_RIP              = (trampoline trigger code)
+  +0x578 GUEST_RIP              = (current guest RIP)
   +0x608 GUEST_LSTAR            = kbase + syscall_offset
   +0x620 GUEST_KERNEL_GS        = per-CPU data
 ```
@@ -181,7 +179,7 @@ Systematic probing confirmed: **every address in the 32MB hole is readable**.
 3. **PCI MMIO hole at GPA 2-3 GB** (0x80000000-0xBFFFFFFF) — 1GB page with NX, identity mapped
 4. **32 MB NPT hole at GPA 0x62800000-0x647FFFFF** — write/execute barrier, ALL reads allowed
 5. **ALL HV memory is readable from guest DMAP** — code, BSS, PSP flag, VMCB, NPT, MSRPM, IOPM
-6. **HV code is fully dumpable** — entire .text section at PA 0x62831000 readable via gascan
+6. **HV code is fully readable** — entire .text section at PA 0x62831000 accessible from guest
 7. **TMR does not block guest CPU reads** — only the HV's own DMAP lacks mappings for its memory
 8. **PD[258] is GMET-free** — only 64KB at GPA 0x605F0000 has no execute-only enforcement
 

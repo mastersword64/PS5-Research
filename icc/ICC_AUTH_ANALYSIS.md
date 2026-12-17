@@ -78,10 +78,10 @@ None of these are accessible through the bridge (always shows the same fixed reg
 ## UPDATE: Session 2 Findings (after reboot)
 
 ### 7. Doorbell ACK Protocol — CRITICAL DISCOVERY
-The M0+ requires a **doorbell ACK** (write 0x2 to BAR2+0x108004) after reading a reply, BEFORE it will accept new non-ping commands. When we patch the kernel ISR to RET, we must ACK manually. Without ACK, only major 0x01 (simple ping) responds — all other commands timeout. **This was the root cause of the "degraded M0+ state" observed previously — it wasn't degraded, just waiting for ACK.**
+The M0+ requires a **doorbell ACK** (write 0x2 to BAR2+0x108004) after reading a reply, BEFORE it will accept new non-ping commands. Without ACK, only major 0x01 (simple ping) responds — all other commands timeout. **This was the root cause of the "degraded M0+ state" observed previously — it wasn't degraded, just waiting for ACK.**
 
-### 8. /authtest Standalone Endpoint
-Created a function that patches kernel once, runs multiple register write + auth tests in one session, then restores kernel. Avoids race conditions from consecutive /exclicc calls. Uses ICC_SEND_GET_ERR macro.
+### 8. Standalone Auth Test
+Performed multiple register write + auth tests in a single session to avoid race conditions.
 
 ### 9. Exhaustive BAR0 Register Scan — NO AUTH BYPASS
 Scanned ALL BAR0 writable registers (Group 1: 0x000-0x0C4, Group 2: 0x800-0x9D0) with zero writes. Every single register write returned auth=0x04 (denied). **BAR0 register manipulation is a confirmed dead end for auth bypass.**

@@ -76,7 +76,7 @@ Exact boundary: **PA `0x2430000`** (48 × 4KB = 192KB into the 2MB page)
 | NPT | **RWX** (gap) | RW- |
 | Guest DMAP PTE | Unmapped (text hole) | RW- |
 | Guest kernel text PTE | RWX (permissive) | RW- |
-| **Net via kwrite64(DMAP+PA)** | **Blocked** | RW- |
+| **Net guest write (DMAP+PA)** | **Blocked** | RW- |
 
 
 ## Bit 58 (Sony-custom?)

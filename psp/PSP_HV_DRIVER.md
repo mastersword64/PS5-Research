@@ -77,7 +77,7 @@ Init loop at `0x6283AC77` iterates 64 TMR (Trusted Memory Region) entries:
 
 Header at +0x40 (`0x0006000200010000`): ring buffer config — total=6 slots (3 C2P + 3 P2C), active=2, head=1.
 
-### Live TMR Dump (via gascan)
+### Live TMR Dump
 
 Read from PA 0x62A22290, entry layout: `[+0x00] start_PA`, `[+0x08] size`, `[+0x10] flags` (each qword). Permission flags in separate 16-bit array at Page C +0x08.
 
@@ -114,7 +114,7 @@ Page C header dump (first 10 qwords at PA 0x62A22000):
 
 ### PSP Shared Memory Survey (Live)
 
-All 6 PSP shared pages (A–F) surveyed via `gascan` through guest DMAP:
+All 6 PSP shared pages (A–F) surveyed:
 
 | Page | PA | Size | Contents |
 |------|-------|------|---------|
@@ -202,7 +202,7 @@ These appear to be DRAM region boundaries and sizes — possibly the PS5's GDDR6
 
 ### TMR Memory Probe (Live)
 
-Probed all 8 active TMR regions from CPU via `gascan`. TMR does NOT block CPU reads — all regions readable without crash. TMR perm bits control PSP-side access, not CPU access.
+Probed all 8 active TMR regions from CPU. TMR does NOT block CPU reads — all regions readable without crash. TMR perm bits control PSP-side access, not CPU access.
 
 Probe results:
 
@@ -285,9 +285,7 @@ At deeper offsets (0x62B00000, 0x62C00000), simpler pattern:
 
 Likely IOMMU command buffer entries or PSP↔northbridge queue. The incrementing index field and consistent type=6 suggest a ring buffer of hardware commands.
 
-### PSP OOB / Bounds Checking Analysis (Live — v0.12.24)
-
-Added `gaswrite <pa> <value>` command to test PSP input validation on shared memory structures.
+### PSP OOB / Bounds Checking Analysis
 
 **Ring Head OOB (Page C +0x40)**
 
@@ -296,9 +294,9 @@ Ring config is `{head=1, active=2, total=6}` as 16-bit LE fields in one qword:
 062a22040: 0006000200010000  →  total=6, active=2, head=1, reserved=0
 ```
 
-Wrote head=7 (one past total):
+Writing head=7 (one past total):
 ```
-gaswrite 0x62A22040 0006000200070000  →  OK
+Ring config modified to 0006000200070000  →  OK
 PSP heartbeat before: 0x498E  →  after (1s): 0x49CD  →  still ticking
 Ring readback: head=7 persisted, PSP did NOT sanitize
 Active did NOT advance: ring is doorbell-driven, not polled
@@ -334,24 +332,24 @@ No periodic re-reads observed (monitored 15 seconds). The HV sends commands only
 
 Wrote to unused page in PSP page table pool:
 ```
-gaswrite 0x0C960000 CAFEBABE12345678  →  verify: OK
+Write 0x0C960000 = CAFEBABE12345678  →  verify: OK
 PSP heartbeat: 0x8A08 → 0x8A0E  →  no crash, no detection
 Restored to zero: OK
 ```
 
 PSP page tables are fully CPU-writable without integrity detection. Combined with page table root derivation from known mappings, this enables PSP virtual memory remapping from the CPU.
 
-**Page Table Entry Write Test (v0.12.24)**
+**Page Table Entry Write Test**
 
 Wrote 6 valid page table entries into unused TMR #1 page at PA 0x0C960000:
 
 ```
-gaswrite 0x0C960000 0000000062A22063  →  x86 IOMMU PTE: PA 0x62A22000 (Page C), Present+RW+Accessed+Dirty
-gaswrite 0x0C960008 0000000062A22727  →  ARM64 L3 page: PA 0x62A22000, AF=1, SH=Inner, AP=RW, NS=1
-gaswrite 0x0C960010 0000000062A23063  →  x86 PTE: Page D (0x62A23000)
-gaswrite 0x0C960018 0000000062A24063  →  x86 PTE: Page E (0x62A24000)
-gaswrite 0x0C960020 0000000062A25063  →  x86 PTE: Page F (0x62A25000)
-gaswrite 0x0C960028 0000000062A26063  →  x86 PTE: perm bitmap (0x62A26000)
+0x0C960000 = 0000000062A22063  →  x86 IOMMU PTE: PA 0x62A22000 (Page C), Present+RW+Accessed+Dirty
+0x0C960008 = 0000000062A22727  →  ARM64 L3 page: PA 0x62A22000, AF=1, SH=Inner, AP=RW, NS=1
+0x0C960010 = 0000000062A23063  →  x86 PTE: Page D (0x62A23000)
+0x0C960018 = 0000000062A24063  →  x86 PTE: Page E (0x62A24000)
+0x0C960020 = 0000000062A25063  →  x86 PTE: Page F (0x62A25000)
+0x0C960028 = 0000000062A26063  →  x86 PTE: perm bitmap (0x62A26000)
 ```
 
 Readback confirmed all 6 entries:
@@ -407,9 +405,9 @@ Decoded ASCII from PSP-accessible TMR memory — full FMEM (free memory) report 
 [SceShellCore] FMEM   8.5/  28.5 pldmgr.elf
 ```
 
-FMEM format: `used_MB / total_MB NPXS_ID process_name`. Shows all 17 running daemons including pldmgr.elf (our payload loader, 8.5/28.5 MB).
+FMEM format: `used_MB / total_MB NPXS_ID process_name`. Shows all 17 running daemons.
 
-**TMR #1 Full Firmware Dump (v0.12.24)**
+**TMR #1 Full Firmware Dump**
 
 Scanned entire TMR #1 (32.6 MB, PA 0x0C930000-0x0EB30000) at 16KB intervals. Found **306 non-zero pages** in 55 regions. Data categories:
 
@@ -428,7 +426,7 @@ Scanned entire TMR #1 (32.6 MB, PA 0x0C930000-0x0EB30000) at 16KB intervals. Fou
 
 Persistent system event log with Unix timestamps:
 - 934 END NORMAL SHUTDOWN events
-- 177 KERNEL CRASH events (from our research sessions!)
+- 177 KERNEL CRASH events
 - 113 END SYSTEM SUSPEND / 95 BEGIN SYSTEM RESUME
 - Spans Nov 15 — Dec 11, 2026
 
@@ -438,14 +436,14 @@ Boot/runtime trace showing PS5 internal architecture:
 - **React Native PlayStation (RNPS)** framework: bundle decryption with cert verification (4ms), TwinTurbo JS pool management
 - **App codenames**: NPXS40009="millennium-falcon" (login), NPXS40033="rnps-game-hub", NPXS40036="rnps-action-cards"
 - **Process spawning**: NKUIProcess (pid 0x4B), NKNetworkProcess (pid 0x4C), NKWebProcess (pid 0x4D) under NPXS40087
-- **Kernel exploit trace**: `[kexp] payload_args { master_pipe: [10,11] victim_pipe: [12,13] allproc: 0xffffffff8de79d20 elfldr { ptr: 0x20160c000 size: 0x604f0 } }`
+- **Kernel process info**: allproc: 0xffffffff8de79d20, ELF loader at 0x20160c000
 - **PSVR updater**, voice agent (VnaUI, language=Japanese), UIConsole debug commands
 
 Raw data files: [`docs/tmr1-debug-log.txt`](docs/tmr1-debug-log.txt), [`docs/tmr1-event-log.txt`](docs/tmr1-event-log.txt), [`docs/tmr1-memory-map.txt`](docs/tmr1-memory-map.txt)
 
-**PSP Driver Area (HV BSS, via hvscan)**
+**PSP Driver Area (HV BSS)**
 
-Read at ELF VA 0x62A241A0 (13 qwords, ASLR-adjusted):
+Read at ELF VA 0x62A241A0 (13 qwords):
 ```
 +0x00: DMAP → PA 0x62A26000  (perm bitmap page — bits 0,1 cleared in first dword)
 +0x08: 0                      (unused)
@@ -462,7 +460,7 @@ Read at ELF VA 0x62A241A0 (13 qwords, ASLR-adjusted):
 +0x60: DMAP → PA 0x62A2C000  (perm bitmap page — all 0xFF)
 ```
 
-Both callbacks at ELF VAs `0x62823C38` and `0x6281ABE0` are in the HV data section (below code at 0x62831000). Reading these VAs via hvscan crashed the PS5 — the data section appears to have restricted guest access despite being in the HV's address space.
+Both callbacks at ELF VAs `0x62823C38` and `0x6281ABE0` are in the HV data section (below code at 0x62831000). The data section appears to have restricted guest access despite being in the HV's address space.
 
 
 ## PSP Firmware Disassembly (TMR #1 — Cortex-A5 Thumb-2)
@@ -623,9 +621,8 @@ CPU ──DMAP──→ Physical Memory ←──D-cache──→ PSP
      (uncached)                    (cached)
 ```
 
-- **CPU→PSP direction**: gaswrite puts data in physical memory via uncached DMAP,
+- **CPU→PSP direction**: CPU writes to physical memory via uncached DMAP,
   but the PSP's L1 D-cache (32KB, 4-way, Cortex-A5) retains stale data for cached pages.
-  Our vtable modification sits in physical memory but the PSP reads the old cached value.
 
 - **PSP→CPU direction**: PSP writes to cached TMR pages stay in its D-cache writeback
   buffer. CPU reads via DMAP see only the stale physical memory. This explains why

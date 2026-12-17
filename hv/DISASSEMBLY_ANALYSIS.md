@@ -182,7 +182,7 @@ Key helper functions:
 - `0x404C0(vm_struct, index, value)` — Write guest parameter / store result
 - `0x3C5B0(mask)` — TMR-related function
 
-## VMCB Hijack Implications
+## Security Architecture
 
 ### Key Findings
 
@@ -192,7 +192,7 @@ Key helper functions:
 
 3. **MSR handler has the strongest protection**: double CFI (PA range check + 5-entry function whitelist). This is the most hardened code path.
 
-4. **NPF handler directly modifies VMCB fields** (nCR3 at +0xB0, clean bits at +0xC0) and prints "Switch memory layout for GameOS". This is the closest analog to what a VMCB hijack would do.
+4. **NPF handler directly modifies VMCB fields** (nCR3 at +0xB0, clean bits at +0xC0) and prints "Switch memory layout for GameOS". This demonstrates dynamic NPT root management by the HV.
 
 5. **VMMCALL with RAX==0x17** is the sole legitimate GameOS→HV hypercall. All other VMMCALL values trigger error logging or #UD injection.
 

@@ -1,6 +1,6 @@
 <svg width="100%" viewBox="0 0 680 720" xmlns="http://www.w3.org/2000/svg">
 <title>PS5 PSP shared memory map</title>
-<desc>Map of PSP shared memory pages discovered through HV mailbox exploration on PS5 FW 6.02. Shows 5 readable shared pages in HV BSS, PSP MMIO location, and protection status.</desc>
+<desc>Map of PSP shared memory pages on PS5 FW 6.02. Shows 5 readable shared pages in HV BSS, PSP MMIO location, and protection status.</desc>
 <style>
   text { font-family: monospace; }
   .title { font-size: 16px; font-weight: bold; fill: #333; }
@@ -85,7 +85,7 @@
 <text class="title" x="40" y="490" text-anchor="start" font-size="14">Protection status discovered</text>
 
 <rect class="box-safe" x="40" y="504" width="290" height="44" rx="6"/>
-<text class="label text-safe" x="185" y="522" text-anchor="middle" font-weight="bold">Safe to read via DMAP</text>
+<text class="label text-safe" x="185" y="522" text-anchor="middle" font-weight="bold">Readable from guest</text>
 <text class="label-sm text-safe" x="185" y="538" text-anchor="middle">Pages A, B, C, D, F</text>
 
 <rect class="box-danger" x="350" y="504" width="290" height="44" rx="6"/>

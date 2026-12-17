@@ -145,65 +145,19 @@ The slide is always page-aligned and varies widely, confirming full ASLR randomi
 
 ### Host Page Tables
 
-The host uses standard 4-level x86-64 paging (PML4 → PDP → PD → PT). Host CR3 points to the PML4 physical address. The host page tables can be walked from the guest using DMAP access (after byepervisor disables NPT) to translate any HV virtual address to its physical address:
+The host uses standard 4-level x86-64 paging (PML4 → PDP → PD → PT). Host CR3 points to the PML4 physical address. The host page tables follow standard 4-level x86-64 paging:
 
 ```
 VA → PML4[bits 47:39] → PDP[bits 38:30] → PD[bits 29:21] → PT[bits 20:12] → PA
 ```
 
-The HV code section uses 2MB large pages (PS bit set in PDE). The NX bit (bit 63) is set on code pages, which must be cleared before injecting executable code.
+The HV code section uses 2MB large pages (PS bit set in PDE). The NX bit (bit 63) is set on code pages.
 
 ---
 
-## Code Cave (FW 6.02)
+### HV Code Section Padding (FW 6.02)
 
-On firmware 6.02, the HV's `.text` section contains 3102 bytes of `0xCC` (int3) padding at the end, between the last real instruction and the section boundary. This unused space can be used to inject custom code that executes in host mode. The cave size and location have only been verified on FW 6.02 — other firmware versions may have different padding sizes or locations.
-
-### Location
-
-| Property | Value |
-|----------|-------|
-| Start (ELF VA) | 0x62a143e2 |
-| Aligned start | 0x62a143f0 (16-byte aligned) |
-| End | 0x62a15000 (section boundary) |
-| Size | 3102 bytes (from 0x143e2), 3088 bytes (from aligned 0x143f0) |
-| Physical address | 0x628453f0 (aligned start) |
-
-### Why It Exists
-
-The HV code section is 0x15000 bytes (86016 bytes). The actual code occupies less than this — the linker pads the remainder with `0xCC` (int3) instructions to fill the section to its declared size. This is standard compiler/linker behavior for code sections.
-
-### Using the Cave
-
-To inject code into the cave:
-
-1. **Locate it**: Walk the host page tables to translate the ELF VA (+ ASLR slide) to a physical address
-2. **Verify**: Read bytes at the target PA via DMAP and confirm they are 0xCC
-3. **Write**: Write your code via DMAP (the guest has full physical memory access after byepervisor)
-4. **NX bit**: The code section's 2MB PDE has NX (bit 63) set. Clear it on the PDE to make the page executable. This is a single kwrite64 to the PDE address found during the page table walk.
-
-No TLB flush is needed after clearing NX — the HV's own VMRUN/VMEXIT cycle handles TLB management.
-
-### Verification
-
-Before writing, verify the cave is intact:
-
-```c
-int cc_count = 0;
-for (int i = 0; i < 512; i++) {
-    if (dmap_read_byte(dmap, cave_pa + i) == 0xCC)
-        cc_count++;
-}
-// Expect 512/512 for first 512 bytes
-```
-
-### Practical Limits
-
-- **3088 bytes** of usable space (from aligned start to section end)
-- Code must be **position-independent** or use absolute addresses (since the cave VA changes with ASLR)
-- The cave is in the **executable code section** — no need to allocate new executable memory
-- Multiple code fragments can share the cave (e.g., trampoline at +0x000, data area at +0x800)
-- Writes should use **8-byte aligned qword writes** via kwrite64 for atomicity
+The HV code section is 0x15000 bytes (86016 bytes). The actual code occupies less than this — the linker pads the remainder with `0xCC` (int3) instructions to fill the section to its declared size. This is standard compiler/linker behavior for code sections. The padding starts at ELF VA 0x62a143e2 (3102 bytes to section end at 0x62a15000).
 
 ### VMCB Layout
 

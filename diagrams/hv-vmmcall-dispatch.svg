@@ -52,7 +52,7 @@
 
 <!-- Other exits branch -->
 <text class="tl" x="88" y="216">0x7B IOIO</text>
-<text class="tl" x="88" y="230">0x7C MSR (our hook)</text>
+<text class="tl" x="88" y="230">0x7C MSR</text>
 <text class="tl" x="88" y="244">0x400 NPF</text>
 <line x1="175" y1="220" x2="148" y2="220" class="arr" marker-end="url(#arrow)"/>
 

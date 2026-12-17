@@ -169,8 +169,8 @@ Evidence:
 
 ## NVS Access via Kernel Device Nodes
 
-**Bypass for error 0x04**: Read NVS through `/dev/iccnvs*` device nodes.
-The kernel ICC driver handles authentication internally. Use `open()/read()`.
+NVS data is accessible through `/dev/iccnvs*` device nodes.
+The kernel ICC driver handles authentication internally.
 
 ### Available NVS Partitions
 
@@ -285,28 +285,11 @@ State 0x02 → BLX [0x4004] (PSP decides next state)
 
 For restricted majors (0x0C-0x0F), PSP sets flags that bypass state 0x11.
 
-### Exclusive ICC Send (/exclicc endpoint) — WORKING
+### Direct ICC Send — Results
 
-Patches 4 kernel ICC functions to RET (0xC3), sends command via SPM, restores kernel.
-Full protocol:
-1. Patch: ktext+0xA006C0, +0xA01630, +0x9FF580, +0x9FFDC0 → 0xC3
-2. Set reply flags: REPLY_BUF_FULL=0, REPLY_BUF_EMPTY=1
-3. Set request flags: BUF_FULL=0, BUF_EMPTY=1
-4. Clear BUF_EMPTY to 0
-5. Write 32-byte message to SPM+0x000
-6. Set BUF_FULL to 1 (WORD write)
-7. Ring doorbell: write 1 (DWORD) to BAR2+0x108004
-8. Poll REPLY_BUF_FULL (SPM+0xFF0) for reply
-9. Read 32-byte reply from SPM+0x800
-10. Restore all 4 kernel functions
+Direct ICC send (bypassing the kernel driver) confirmed: Major 0x07 replies in 5ms. Majors 0x06, 0x0C return error 0x04 (auth denied). Majors 0x0D-0x0F timeout (no reply). Auth flag is firmware-enforced, not kernel-enforced.
 
-**Results**: Major 0x07 replies in 5ms with our cookie. Majors 0x06, 0x0C return error 0x04
-(auth denied). Majors 0x0D-0x0F timeout (no reply). Auth flag is firmware-enforced.
-
-**Key discoveries**: DMAP must use g_dmap (not g_mbox.dmap which requires /mbox init).
-Doorbell global at kernel data VA TEXT_BASE+0xA00930+0x067F6630 stores offset 0x108000.
-
-### Minor Scan Results (via /iccscan, all minors 0x0000-0x003F)
+### Minor Scan Results (all minors 0x0000-0x003F)
 
 | Major | Result | Notes |
 |-------|--------|-------|
@@ -323,13 +306,6 @@ check uniformly across all minors for restricted majors.
 **Doorbell ACK protocol**: After reading a reply, write 0x2 (DWORD) to
 BAR2+0x108004 to acknowledge. Without ACK, M0+ won't process the next request.
 
-### Auth Bypass Strategies
-
-1. ~~**PCI BAR SRAM write**~~ — BAR0 registers are read-only from PCI
-2. ~~**Minor-level bypass**~~ — Auth is per-major, no minor escapes it
-3. **Firmware patch** — change BEQ→B at 0x0488 (`0xD00B` → `0xE00B`)
-4. **PSP function table hijack** — replace pointer at `0x4004` to force state 0x11
-
 ## Safety Rules
 
 - **5ms minimum** between MMIO reads
@@ -339,5 +315,5 @@ BAR2+0x108004 to acknowledge. Without ACK, M0+ won't process the next request.
 - **DO NOT** probe SMN 0x03B10500-0x03B10580
 - **DO NOT** send ICC major=0x09 (UART) or major=0x04 minor>=0x0006
 - **DO NOT** deploy sflash ELF after hvpatch (crashes PS5)
-- All MMIO access via DMAP: `kread(dmap + PA)` / `kwrite(dmap + PA)`
-- DMAP changes each reboot — always read current value first
+- All MMIO access is via physical address mapping
+- DMAP base changes each reboot
