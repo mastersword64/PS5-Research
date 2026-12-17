@@ -1,0 +1,1414 @@
+AWAVAUATSH
+8[A\A]A^A_]
+AWAVAUATSD
+[A\A]A^A_]
+AWAVAUATSH
+x[A\A]A^A_]
+AWAVATSI
+[A\A^A_]
+AWAVAUATSH
+[A\A]A^A_]
+AWAVAUATSH
+[A\A]A^A_]
+[A\A^A_]
+AWAVAUATSPE1
+[A\A]A^A_]
+AWAVAUATSH
+[A\A]A^A_]
+AWAVAUATSH
+cffffff.
+HyLonome: invalid sig
+#HL%02d: [SBUG](%s:%d) NULL
+#HL%02d: ERROR phent at %p must be memsz == filesz
+HVE: Page Fault.  VA=CR2=%p CR3=%p
+D:/PSDEV/jenkins/workspace/ppr-hv/boot/loader.c
+[HV%d] aslr=%p, vec=0x%llx, code=0x%llx
+[HV%d] rax: %p, rbx: %p, rcx: %p, rdx: %p, rsi: %p, rdi: %p, rbp: %p
+#HL%02d: ERROR(%s:%d) alloc request failed (%x pages)
+#HL%02d: [WARN] cannot find %p elf location
+#HL%02d: WARN LEGACY MAP %p -> %p ATTR %x
+#HL%02d: ERROR(%s:%d) Failed to map config page, ret=%d
+#HL%02d: ERROR(%s:%d) Failed to map secondary metadata, ret=%d
+HyLonome: wrong magic
+#HL%02d: WARN failed to direct map memory %p %p(%d)
+#HL%02d: [WARN] unknown hypervisor systemcall
+#HL%02d: [SBUG](%s:%d) invalid arg: count=%d
+alloc starts at %p(0x%x) but reserved up until %p
+ASLR seed = 0x%08lx
+.rela.dyn
+.init_bsp
+#HL%02d: ERROR(%s:%d) Failed to map UART: %p
+HVE%d: core%d
+[HV%d] r8: %p, r9: %p, r10: %p, r11: %p, r12: %p, r13: %p, r14: %p, r15: %p
+[HV%d] XCR0: 0x%llx
+#HL%02d: [SBUG](%s:%d) out of range index
+.init_ap
+#HL%02d: ERROR(%s:%d) Failed to map bss common pages, ret=%d
+.ro_stack_chk_guard
+D:/PSDEV/jenkins/workspace/ppr-hv/boot/boot.cpp
+#HL%02d: [WARN] unknown relocation type
+#HL%02d: [SBUG](%s:%d)  we dont' own lock. value = %d
+#HL%02d: ERROR(%s:%d) unexpected cpusetsid number
+D:/PSDEV/jenkins/workspace/ppr-hv/boot/bsp.c
+#HL%02d: [WARN] VMCR: already locked
+#HL%02d: ERROR(%s:%d) invalid page %p
+0123456789abcdef
+#HL%02d: ERROR(%s:%d) Failed to map text common pages, ret=%d
+Loading Hypervisor...
+#HL%02d: ERROR(%s:%d) invalid %s %p
+#HL%02d: ERROR phent at %p must be aligned
+D:/PSDEV/jenkins/workspace/ppr-hv/boot/paging.c
+0123456789ABCDEF
+#HL%02d: ERROR(%s:%d) Failed to map: %p
+#HL%02d: ERROR(%s:%d) Failed to map TLS: %p
+#HL%02d: ERROR(%s:%d) Failed to map stack: %p
+lgdt_helper
+#HL%02d: ERROR(%s:%d) Failed to map IOMMU base, ret=%d
+#HL%02d: ERROR(%s:%d) failed to lock VM_CR.LOCK!
+#HL%02d: [SBUG](%s:%d) already locked!: %p
+range check failed %d on hv_map_memory virt = %p, phys = %p, size = 0x%llx
+#HL%02d: ERROR(%s:%d) Failed to map APIC base, ret=%d
+boot loader aborted. trace %d
+#HL%02d: ERROR(%s:%d) Failed to load at phent offset %d
+#HL%02d: [WARN] invalid args to map_memory (virt=%p phys=%p sz=%lx)
+__stack_chk_fail
+#HL%02d: ERROR(%s:%d) level4 entry set!
+[HV%d] rsp: %p, cr0: %p, cr2: %p, cr3: %p, cr4: %p, rip: %p
+D:/PSDEV/jenkins/workspace/ppr-hv/boot/util.c
+[HV%d] %p: 
+D:/PSDEV/jenkins/workspace/ppr-hv/boot/page_pool.c
+UAWAVAUATS
+[A\A]A^A_]
+UAWAVAUATS
+[A\A]A^A_]
+AWAVATSL
+[A\A^A_]
+AWAVAUATSH
+AUATAWASAVAR
+8[A\A]A^A_]
+AWAVAUATSPH
+[A\A]A^A_]
+AWAVAUATSH
+AWAVAUATSPH
+[A\A]A^A_]
+[A\A]A^A_]
+AWAVATSD
+[A\A^A_]
+AWAVAUATSPA
+[A\A]A^A_]
+AWAVAUATSH
+8[A\A]A^A_]
+8[A\A]A^A_]
+8[A\A]A^A_]
+AWAVAUATSH
+h[A\A]A^A_]
+AWAVAUATSH
+([A\A]A^A_]
+AWAVAUATSH
+([A\A]A^A_]
+AWAVAUATSH
+[A\A]A^A_]
+[A\A]A^A_]
+[A\A]A^A_]
+AWAVAUATSH
+X[A\A]A^A_]
+AWAVAUATSH
+effffff.
+[A\A]A^A_]
+AWAVAUATSH
+[A\A]A^A_]
+[A\A^A_]
+AWAVAUATSH
+[A\A]A^A_]
+AWAVAUATSP
+[A\A]A^A_]
+AWAVAUATSP
+[A\A]A^A_]
+AWAVAUATSH
+K(H1C@H1KHH
+C H3D$`H
+C@H3L$hH
+C H3D$`H
+C(H3D$hH
+[A\A]A^A_]
+AWAVAUATSP
+[A\A]A^A_]
+AWAVAUATSH
+[A\A]A^A_]
+AWAVSPHc
+{HVdata}H
+AWAVAUATSH
+[A\A]A^A_]
+AWAVSPHc
+{HVdata}H
+ over thH
+x jumpedH
+e lazy d
+brown foH
+A quick H
+AWAVAUATSH
+[A\A]A^A_]
+AWAVSPHc
+AWAVATSH
+P[A\A^A_]
+AWAVAUATSH
+;ffffff.
+[A\A]A^A_]
+AWAVAUATSH
+[A\A]A^A_]
+AWAVAUATSH
+$ffffff.
+s&ffffff.
+[A\A]A^A_]
+AWAVAUATSH
+[A\A]A^A_]
+AWAVAUATSPL
+[A\A]A^A_]
+AWAVAUATSH
+([A\A]A^A_]
+[A\A^A_]
+AWAVAUATSPH
+[A\A]A^A_]
+AWAVAUATSPH
+[A\A]A^A_]
+AWAVAUATSH
+X[A\A]A^A_]
+AWAVAUATSH
+8[A\A]A^A_]
+AWAVAUATSPI
+[A\A]A^A_]
+AWAVAUATSH
+X[A\A]A^A_]
+AWAVAUATSH
+X[A\A]A^A_]
+AWAVAUATSH
+X[A\A]A^A_]
+AWAVAUATSP
+[A\A]A^A_]
+AWAVAUATSH
+h[A\A]A^A_]
+AWAVAUATSH
+([A\A]A^A_]
+AWAVAUATSH
+8[A\A]A^A_]
+8[A\A]A^A_]
+AWAVATSH
+0[A\A^A_]
+AWAVATSH
+0[A\A^A_]
+AWAVAUATSH
+H[A\A]A^A_]
+AWAVAUATSH
+[A\A]A^A_]
+AWAVAUATSH
+[A\A]A^A_]
+AWAVAUATSH
+[A\A]A^A_]
+AWAVAUATSH
+H[A\A]A^A_]
+[A\A^A_]
+[A\A^A_]
+AWAVAUATSH
+H[A\A]A^A_]
+AWAVAUATSH
+[A\A]A^A_]
+AWAVAUATSH
+([A\A]A^A_]
+([A\A]A^A_]
+AWAVAUATSPH
+[A\A]A^A_]
+|$(VMVMutA
+2022/08/24 04:07
+        PS Hypervisor
++H%02d: [INFO]   IVM text segment = %p
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/lock.cpp
++H%02d: [WARN] Current CR0 = 0x%016lx, new value at gpr[%lu] = 0x%016lx which is illegal. Abort (rip=0x%016lx).
++H%02d: [WARN] RIP %08llX Read from MSR 0x%08llX intercepted!
+CR0_READ
+CR2_WRITE
+CR4_WRITE_TRAP
++SS | Caused by shadow stack
+  SYSENTER_EIP = %p
+  GHCB = %llx
+  RBP = %llx
+DISABLE_STARTUP_MP
++H%02d: [WARN] unknown VMMCALL 0x%lx
++H%02d: [INFO] Map TMR #%02d memory region for IOMMU: %p-%p, 0x%lx
++H%02d: [INFO] devid 0x%x (MP4) is requested
++H%02d: ERROR(%s:%d) core id mismatch
++H%02d: ERROR(%s:%d) null vc ptr
++H%02d: [WARN] PPR-> BIOS_ERROR [rd_ff88]
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/page_pool.cpp
++H%02d: [WARN] wr_MSR_CHECK[%x] guest tried to change to %p from %p
+EXCP17_AC
+IDTR_READ
+For more detail, see APM vol.2 15.25.7
++H%02d: [DEBUG] KHV: %d[%s] (RAX=%p) RET=%d
++H%02d: [INFO] skip map: %p - %p
++H%02d: [WARN] FPU state is not saved for vm %d core %d
++H%02d: [INFO] Take internal NMI
++H%02d: [WARN] VMEXIT HANDLE RET=%d. Exit = (0x%lx) [0x%lx, 0x%lx]
+94ccc644e565bd118c75467634983910a1de3558
+          HV_BUILD_BRANCH:   %s
++H%02d: ERROR(%s:%d) invalid args to map_memory
+DR2_READ
+EXCP10_TS
+EXCP18_MC
+CR13_WRITE_TRAP
+AVIC_NOACCEL
++ID | Access was a code read
+  LSTAR = %p
+IOMMU_CHECK_CMD_COMPLETION
++H%02d: [WARN] TMR #%02d is already set.
++H%02d: [INFO] IOMMU: device %2d: iommu_dte_ptr=%p-%p
++H%02d: ERROR(%s:%d) misaligned tail
++H%02d: [DEBUG] set RIP: %p (previous: %p, nRIP: %p)
++H%02d: [INFO] RO region is encrypted
++H%02d: ERROR(%s:%d) failed to allocate save area
++H%02d: [INFO] [INIT] %s (%x)
++H%02d: ERROR(%s:%d) invalid args to map_memory (virt=%p phys=%p sz=%lx)
++H%02d: [INFO] PSP comm: scratch = %p, ret = 0x%x, status = 0x%x
++H%02d: [INFO] PSP BAR is not enabled
++H%02d: [WARN] %p Intercepted IoWrite(0x%08X, 0x%08X) width=%d, no handler
++P  | Present
+  LDTR.limit = %llx
+  IO_MAP  = %p
+  R12  = %llx
+IOMMU_CHECK_EVLOG_REGS
+GET_TMR_VIOLATION_ERROR
+FLUSH_PMC_COUNTERS
++H%02d: [WARN] TMR set: Failed to unmap TMR #%02d memory region for default IOMMU: %d
++H%02d: [INFO] IOMMU: unexpected eventlog length.
++H%02d: ERROR(%s:%d) fail to map iommu identical for default devices
++H%02d: [WARN] NPT load returned %d
++H%02d: [WARN] IVM ASID = %d
+DESKTOP-HVWIN01;DESKTOP-HVWIN01
++H%02d: [DEBUG] [INIT] %lx
+DR10_WRITE
+EXCP8_DF
+IDTR_WRITE
+  EVENT_INJ = %p
+IOMMU_UNBIND_PASID
++H%02d: ERROR(%s:%d) invalid ASID
++H%02d: [DEBUG] Virtualize core %d: (rip, rsp, cr3) = (%p, %p, %p)
++H%02d: [WARN] invalid SEV mode type: %d
++H%02d: [INFO] IVM RO segment size is 0x%llx
++H%02d: [SBUG](%s:%d) out of range index
++H%02d: [WARN] ..invalid level3 %p
++H%02d: [WARN] VMEXIT: invalid exitinfo for cr0 (0x%016lx)
+CR9_READ
+DR8_READ
+DR8_WRITE
+TASK_SWITCH
++US | Access was user or MMU
++H%02d: [INFO] IOMMU: tail pointer is illegal.
++H%02d: [INFO] %s can't stop CB. SR:0x%016lx retry:%d
++H%02d: ERROR(%s:%d) mmio base null
+hv_iommu_init_hv_hw
+D:/PSDEV/jenkins/workspace/ppr-hv/src/svm/vmcb.cpp
++H%02d: [INFO] [IVM %02d]: %x
+          HV_BUILD_DATE:     %s
+          HV_BUILD_REVISION: %s
++H%02d: [INFO]   HV_BASE        = %p, HV_END       = %p
++H%02d: [INFO] insufficient size fo unmap this 1GB leaf: sz = %d(0x%x). data = 0x%08lx
++H%02d: WARN LEGACY MAP %p -> %p ATTR %x
++H%02d: [INFO] Creating IVM crash dump...
++H%02d: [DEBUG] MSR_R %x %p
+CR1_READ
+CR3_READ
+DR4_WRITE
+DR13_WRITE
+SHUTDOWN
+EFER_WRITE_TRAP
+  G_PAT = %llx
+  MSR_MAP = %p
+  NESTED_CR3 = %llx
++H%02d: [INFO] failed to send NMI to core %d
++H%02d: [INFO] map low prio: %p - %p
++H%02d: ERROR(%s:%d) fail to map iommu identical for mp4
++H%02d: ERROR(%s:%d) no vm
++H%02d: [DEBUG] rd_c00 %04x = %02x
++H%02d: __stack_chk_fail
++H%02d: [WARN] uninitialized init entry! %s.
++H%02d: [INFO] 0x%x pages, i = 0x%x, this->size = 0x%x, count = 0x%x
++H%02d: [DEBUG] mempool (%.5s): %d pages allocated. Total usage: %d / %d
++H%02d: [INFO] wr_VM_CR %llx..dropped
++H%02d: [DEBUG] MSR_W %x %p
+CR8_WRITE
+CR9_WRITE
+EXCP5_BOUNDS
+CR7_WRITE_TRAP
+-RW | Access was not write or guest PT walk
+  CPL = %x
+NPT hole
+to null address
++H%02d: [DEBUG] BIOS ====> %08x
++H%02d: [DEBUG] IO_R %04x %x:%d
+CR6_WRITE
+CR15_WRITE
+GDTR_READ
+MWAIT_CONDITIONAL
+CR12_WRITE_TRAP
+CR15_WRITE_TRAP
+low priority (identical)
++H%02d: [INFO] map null: %p - %p to 0
++H%02d: [WARN] Cancel IVM execution after error
+Starting Hypervisor...
++H%02d: [INFO] page table %p is going to be dumped:
++H%02d: [DEBUG] IOMMU: %d pages are newly allocated for a mapping
++H%02d: [DEBUG] MAP_PAGES %p   virt %p phys %p sz %p %04x
+DR6_READ
+TR_WRITE
+FERR_FREEZE
+CR2_WRITE_TRAP
++37 | The page was a supurvisor shadow stack in the leaf of nPT
+  RAX = %llx
+  RSP = %llx
+  AVIC_APIC_BAR = %llx
+identical map
++H%02d: [INFO] map direct: %p - %p
++H%02d: [INFO] %s can't stop CB3. SR:0x%016lx retry:%d
++H%02d: [WARN] Switch memory layout for GameOS
++H%02d: [WARN] BAD_RD_RTC %d
++H%02d: [INFO] IVM will be running on SEV / SEV_ES mode
++H%02d: [INFO] IVM SEV-ES initialization run %d
++H%02d: [WARN] LV4 %p ..invalid
++H%02d: [INFO] CONFIG_HISTOGRAM: offset %d step %d
++H%02d: [INFO] PSP BAR is not locked
++H%02d: [INFO] PSP BAR seems legit: 0x%lx
+EXCP3_BP
+EXCP29_VC
+  INSN_BYTES:
+%s sel=%04x attrib=%04x base=%p lim=%p
+  GDTR.limit = %llx
+  RIP = %llx
+  AVIC_BACKING_PAGE = %llx
+  INTERCEPT_CR (R:W) %04x:%04x
+SET_HOST_PERFCTL
++H%02d: [INFO] TMR #%02d is going to be unset
++H%02d: [INFO] TMR memory range check for [%p - %p) (map) (perm = %d)
++H%02d: [INFO]    skip: [%p - %p) (remain mapped, allow_bmp = 0x%08x)
++H%02d: [INFO] map target: %p - %p to %p
++H%02d: [WARN] IVM error: Exit code is %d (0x%llx)
++H%02d: [WARN] Failed to init GameVM: %d
++H%02d: [WARN] BAD_RD %d
++H%02d: [WARN] IVM vmgexit check failed: %d
++H%02d: [INFO]   ASLR_SEED = (0x%016llx, 0x%016llx)
++H%02d: [WARN] Can't handle this level %d here.
++H%02d: [WARN] Can't handle this level %d to split.
++H%02d: [DEBUG] start = %p, cr3 = %p at core %d
++H%02d: [DEBUG] start = %p, cr3 = %p
+CR1_WRITE
+DR0_WRITE
+CR0_SEL_WRITE
+CR8_WRITE_TRAP
+  LDTR.sel = %04x
+  RFLAGS = %llx
+  AVIC_LOGICAL_TABLE = %llx
+VMCLOSURE_INVOCATION
++H%02d: [DEBUG] tmr_violation={config=%p, status=%p, synd=%p, addr=%p}
++H%02d: [INFO] map request returned ALREADY_MAPPED
++H%02d: ERROR(%s:%d) handle sev-es
++H%02d: [INFO] VMEXIT: %08lx
++H%02d: [WARN] ASID is 0. IVM is not encrypted.
+  %s, %s
++H%02d: [SBUG](%s:%d) invalid arg (%d > %d)
++H%02d: ERROR(%s:%d) failed too alloc initial level4 entry
++H%02d: [WARN] RIP %08llX Write to MSR 0x%08llX with value %08llX intercepted!
+DR1_READ
+DR9_READ
+DR10_READ
+CR5_WRITE_TRAP
+-US | Access was supervisor
+--WRMSR %08x %p
++H%02d: [WARN] TMR #%02d flags bit 0 is still set
+not initialized
+a target address specified
+hv_iommu_stop_command_buffers
++H%02d: [DEBUG] rd_RTC %02x = %02x
++H%02d: [WARN] BAD_RD_FFFF %d
++H%02d: [DEBUG] CPUID %p(%p), eax:%x, ebx:%x, ecx:%x, edx:%x
++H%02d: [WARN] IVM exit code is %d, [0x%llx, 0x%llx]
+    *********************************************************
++H%02d: [INFO]   virt: fcram = %p, cpddr = %p, uart = %p, smc = %p, 
++H%02d: [WARN] ..invalid level2 %p
++H%02d: ERROR(%s:%d) invalid page %p
+%09llx -> %09llx (%s) 
+CR12_WRITE
+DR0_READ
+CR9_WRITE_TRAP
++32 | Occurred while translating the guest's finnal PA
+--%s%s ADDR=%x VAL_SZ=%x
+  CR0 = %llx
+  SYSENTER_ESP = %p
+  CR4 = %llx
+  AVIC_ENABLE = %llx
+  RSI = %llx
+IOMMU_READ_DEVICE_TABLE
++H%02d: [INFO] Map TMR #%02d memory region for CCM: %p-%p, 0x%lx
++H%02d: [WARN] TMR unset: Failed to map TMR #%02d memory region for MP4: %d
++H%02d: [INFO] IOMMU: command_buffer=%p-%p(%d), dte=%p-%p
++H%02d: [WARN] IVM error code %d
++H%02d: [INFO] sk_param spa = %p
++H%02d: [WARN] HV-IVM parameter address is not provieded.
++H%02d: ERROR(%s:%d) failed to allocate msr map pages
++H%02d: [DEBUG] %x
++H%02d: ERROR(%s:%d) alloc request failed (%x pages, i = %x, this->size = %x, count = %x)
++H%02d: ERROR(%s:%d) null table
+hy.debug
++H%02d: [WARN] PSP shared memory connection failed (%d)
++H%02d: ERROR(%s:%d) invalid %s %p
+CR11_READ
+CR13_READ
+DR13_READ
+DR11_WRITE
+  IDTR.base = %llx
+  SYSENTER_CS = %p
+  VMSA_ES = %p
+  RDI = %llx
+STARTUP_MP
++H%02d: [WARN] mapping [%p - %p) has retcode %d
++H%02d: [INFO] TMR memory range check for [%p - %p) (unmap)
++H%02d: ERROR(%s:%d) out of range guest
++H%02d: [INFO] memmap_rw:  D:/PSDEV/jenkins/workspace/ppr-hv/src/svm/vm.cpp:%d|(%p, +0x%llx)
++H%02d: [INFO]   BIOSARGS={sz=%d, sig=%c%c%c%c, kernel=%p-%p, mp4_tmr=%p-%p, iommu=%p-%p, flags=%p, qaf=%02x%02x%02x%02x, fcram=%p}
+CR14_READ
+EXCP14_PF
+EXCP30_SX
+CR1_WRITE_TRAP
+  GDTR.base = %llx
+  RBX = %llx
++H%02d: ERROR(%s:%d) sc->lock: null
++H%02d: [INFO] %016p
++H%02d: [WARN] Get sector failed at fs_chunk_writer::create. (%d)
+D:/PSDEV/jenkins/workspace/ppr-hv/src/emul/msr.cpp
++H%02d: [INFO] relocate APIC_BASE
+DR3_READ
+DR14_READ
+CR3_WRITE_TRAP
+FLUSH_HV_COUNTERS
++H%02d: [WARN] BAD_WR_RTC %d
++H%02d: [WARN] BAD_WR_PPR80 %d
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/main.cpp
++H%02d: [INFO]   HV-IVM buffer = %p
++H%02d: [INFO] device [%xh:%xh] is found at %d:%d.%d
++H%02d: [INFO] MP4: %04d:%02d.%1d
++H%02d: [DEBUG] CR4: 0x%016lx -> 0x%016lx
++H%02d: [WARN] Current CR4 = 0x%016lx, new value at gpr[%lu] = 0x%016lx which is illegal. Abort (rip=0x%016lx).
++H%02d: [DEBUG] IO_W %04x %x:%d
+CR15_READ
+CR11_WRITE_TRAP
++33 | Occurred while translating the guest PT
+  CR2 = %llx
+  AVIC_PHYSICAL_TABLE = %llx
+  INTERCEPT_DR (R:W) %04x:%04x
+================================================================
++H%02d: ERROR(%s:%d) SEV mode error
++H%02d: [DEBUG] #CPUID exit
+D:/PSDEV/jenkins/workspace/ppr-hv/src/ivm/msr.cpp
+          HV_BUILD_HOST:     %s
++H%02d: [INFO] insufficient size fo unmap this 2MB leaf: sz = %d(0x%x). data = 0x%08lx
+0123456789abcdef
++H%02d: [WARN] LMSW instruction is not supported
+DR5_WRITE
+EXCP6_UD
+unknown MSR state
+  LDTR.base = %llx
+SET_OBSOLETE_1
++H%02d: [INFO] Map TMR #%02d memory region for MP4: %p-%p, 0x%lx
+D:/PSDEV/jenkins/workspace/ppr-hv/src/svm/vm.cpp
++H%02d: [WARN] PPR->io_rd_80
++H%02d: [WARN] PPR-> [wr_ff88]
++H%02d: [WARN] no inspection
++H%02d: [INFO] [IVM %02d] head = %d, tail = %d
+hy.crash
++H%02d: [INFO] IVM crash dump notification to SK: ret code = %d, dump SPA = %p
+CR11_WRITE
+DR12_WRITE
+EXCP0_DIV0
+EXCP11_NP
+LDTR_READ
+CR0_WRITE_TRAP
+CR14_WRITE_TRAP
++RSV| Corresponding NPT entry has RSV bits
+  CR3 = %llx
+  GENERAL_INTERCEPTS = %llx
+  R15  = %llx
++H%02d: [WARN] TMR request is overlapping
+D:/PSDEV/jenkins/workspace/ppr-hv/src/gameos/msr.cpp
++H%02d: [WARN] VMSA is not set. Non-encrypted IVM setup is aborted.
++H%02d: [INFO] IVM SEV-ES first run %d
++H%02d: [WARN] RO segment permission change failed with %d, %p+0x%llx
+rsp: %016llx, cr0: %016llx, cr2: %016llx, cr3: %016llx, cr4: %016llx, rip: %016llx
+rax: %016llx, rbx: %016llx, rcx: %016llx, rdx: %016llx, rsi: %016llx, rdi: %016llx
++H%02d: hypervisor aborted (code %d). Inject #SX and continue...
++H%02d: [SBUG](%s:%d) null
+ | REM %p
++H%02d: [WARN] VMEXIT: invalid exitinfo for cr4 (0x%016lx)
++H%02d: [WARN] Intercepted IoRead(0x%08X) width=%d, no handler
+CR3_WRITE
+DR2_WRITE
+DR6_WRITE
+DR9_WRITE
+DR14_WRITE
+EXCP12_SS
+EXCP19_XF
+-P  | Not present
+--RDMSR %08x
++H%02d: [INFO] TMR #%02d is going to be set, perm = %d [%p - %p)
++H%02d: [WARN] TMR unset: Failed to map TMR #%02d memory region for default IOMMU: %d
++H%02d: [INFO]  not found
++H%02d: [WARN] .. unexpected width %d
++H%02d: [WARN] Hypervisor failed to handle VMEXIT from VM (ASID=%d) with code %d
++H%02d: [INFO] VMGEXIT: IVM GHCB=%p, (rax, rbx, rcx) = (0x%llx, 0x%llx, 0x%llx)
++H%02d: [WARN] mailbox returned %d.
++H%02d: [SBUG](%s:%d) already locked!: %p
++H%02d: [DEBUG] nPT: %d pages are newly allocated for a mapping
++H%02d: [INFO] memmap:     D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/ivm_buffer.cpp:%d|(%p, +0x%llx)
+0123456789ABCDEF
++H%02d: [INFO] PSP test message: ret = 0x%x, status = 0x%x, val = 0x%x
+CR4_READ
+CR10_READ
+CR0_WRITE
+CR5_WRITE
+DR7_READ
+CR10_WRITE_TRAP
+  SFMASK = %p
+  CONTROL2 = %llx
++H%02d: [INFO] x.start=%p, x.end=%p, x.type=%d, x.config=%s
++H%02d: [INFO]   unmap: [%p - %p)
++H%02d: [INFO] IOMMU: new tail is out of bound
++H%02d: [INFO] %s can't stop CB2. SR:0x%016lx retry:%d
++H%02d: ERROR(%s:%d) failed to allocate vmcvb
++H%02d: ERROR(%s:%d) guest hasn't seen alloc
++H%02d: [DEBUG] cur->%x
+[INIT] error at %s
++H%02d: [INFO] Writing IVM crash dump...
++H%02d: ERROR(%s:%d) failed to allocate primary io pages
+DR11_READ
+DR1_WRITE
+EXCP2_NMI
+  R8  = %llx
+  R9  = %llx
+IOMMU_ENABLE_DEVICE
++H%02d: [INFO] map_memory_region: %p->%p, len = %d...
++H%02d: [INFO]  found: type = %d, config = %d, start = %p
++H%02d: [INFO]    skip: [%p - %p) (deny_bmp = 0x%08lx)
++H%02d: [INFO] PSP: %04d:%02d.%1d
++H%02d: [INFO] PSP at %p is ready
+CR2_READ
+CR6_READ
+CR13_WRITE
+  nRIP = %llx
+SET_NPT_TMR_HOLING
+CONFIG_HISTOGRAM
++H%02d: ERROR(%s:%d) guest already init
++H%02d: [INFO] memmap:     D:/PSDEV/jenkins/workspace/ppr-hv/src/ivm/ivm.cpp:%d|(%p, +0x%llx)
++H%02d: [WARN] IVM ringbuffer is not provided
+vec=0x%016llx, code=0x%016llx
++H%02d: [SBUG](%s:%d) nullptr
++H%02d: ERROR(%s:%d) level4 entry set!
+..%d entries
++H%02d: [INFO] Guest MSR::APIC value is 0x%08x
+CR14_WRITE
+-RSV| Corresponding NPT entry does't have RSV bits
+-ID | Access was not a code read
+-SS | Not caused by shadow stack
+  R10  = %llx
+CORE%d :
+SET_CPUID_PS4
++H%02d: [WARN] TMR set: Failed to set TMR #%02d memory region for CCM: %d
++H%02d: [WARN] TMR set: Failed to unmap TMR #%02d memory region for MP4: %d
++H%02d: [INFO] TMR #%02d current config: [%p - %p) [perm: %d]
++H%02d: [INFO] IVM text = %p->%p
+%016llx: 
++H%02d: [INFO]   page_pool = %p + %p (+ %p)
++H%02d: [INFO] memmap_mmio:D:/PSDEV/jenkins/workspace/ppr-hv/src/drivers/psp.cpp:%d|(%p, +0x%llx)
+CR10_WRITE
+EXCP1_DBG
+EXCP4_OVF
+EXCP16_MF
+  TR.sel = %llx
+  EFER = %llx
+  INT_CTRL1 = %llx
+  R11  = %llx
+  R13  = %llx
+EXIT_INFO:
++H%02d: ERROR(%s:%d) no vmcb
++H%02d: [WARN] IVM tsc: start_tsc = 0x%llx, current_tsc = 0x%llx.
++H%02d: [INFO] IVM will be running on SEV_ES mode
++H%02d: [INFO] memmap_rw:  D:/PSDEV/jenkins/workspace/ppr-hv/src/ivm/ivm.cpp:%d|(%p, +0x%llx)
++H%02d: [WARN] null ptr
+CR5_READ
+DR3_WRITE
+AVIC_INCOMPLETE_IPI
+  NESTED_CTRL = %llx
+  R14  = %llx
+IOMMU_BIND_PASID
++H%02d: [DEBUG] wr_RTC %02x = %02x
++H%02d: [DEBUG] wr_c00 %04x = %02x
+build_minimal_conf.in
++H%02d: [INFO]   IVM logging region = %p (+0x%llx)
++H%02d: [WARN] Failed to get child entry
++H%02d: [WARN] overlap check fail: id = %d, q.out = 0x%lx, overlap_ok = 0x%lx
+CR12_READ
+CR4_WRITE
+DR5_READ
+DR15_READ
+EXCP13_GPF
+GDTR_WRITE
+LDTR_WRITE
+SET_CPUID_PPR
++H%02d: [DEBUG] cr0, 2, 4, efer = %p, %p, %p, %p
++H%02d: [WARN] BAD_WR %d
++H%02d: [INFO] IVM ro = %p->%p
++H%02d: [INFO] bitmap %p usage:
++H%02d: [DEBUG] MAP_UNCACHED %p -> %p %p
++H%02d: [INFO] %d devices found.
++H%02d: [INFO] PSP shared mem: addr = %p, mtxId = 0x%x, mtxVal = 0x%x
+CR7_WRITE
+DR12_READ
+  IDTR.limit = %llx
+  KERNEL_GS_BASE = %p
+  NUM_BYTES = %d
+VMMCALL_HV_???
++H%02d: [INFO]     map: [%p - %p) (allow_bmp = 0x%08lx)
++H%02d: [WARN] VMSA address is not provided.
++H%02d: [WARN] RO region is not encrypted
+          CONFIG FILE:       %s
++H%02d: [INFO]   HV_REGION_BASE = %p, HV_REGION_END= %p
+DR15_WRITE
+EXCP7_NM
+NPF EXITINFO1 0x%llx decode: 
+IOMMU_SET_GUEST_BUFFERS
++H%02d: [INFO] send NMI to %d
++H%02d: ERROR(%s:%d) no save state pointer! sev_es=%d
++H%02d: [DEBUG] IO_RD 0xffff %p
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/paging.cpp
+CR8_READ
+CR6_WRITE_TRAP
+VMEXIT[%s] ASID=%2x [%x:%p:%p:%p] RIP=%p RAX=%p RSP=%p
++RW | Access was write or guest PT walk
+  TR.base = %llx
+  EXIT_CODE = %llx %llx %llx %llx
+  GUEST_ASID = %llx
+  INTERCEPT_EXCEPTIONS %08x
+  RCX = %llx
+  RDX = %llx
+UNSET_NPT_TMR_HOLING
+CLEAR_HV_COUNTERS
++H%02d: [WARN] TMR unset: Failed to map TMR #%02d memory region: %d
++H%02d: [SBUG](%s:%d)  we dont' own lock %p
++H%02d: ERROR(%s:%d) null ptr
++H%02d: [INFO] TMR #%02d perm 0x%x: [%p, %p)
+D:/PSDEV/jenkins/workspace/ppr-hv/src/emul/io.cpp
+CR7_READ
+DR4_READ
+DR7_WRITE
+EXCP9_COP
+  TR.limit = %llx
+  INT_CTRL2 = %llx
+D:/PSDEV/jenkins/workspace/ppr-hv/src/svm/iommu.cpp
++H%02d: [INFO] Target is in development mode. Permit RDPRU
+A quick brown fox jumped over the lazy dogs
+AuthcAMDenti
+AuthcAMDenti
+DG1305SML87IB   
+                
+               
+hypercore
+d:/PSDEV/jenkins/workspace/ppr-hv/build/src/hypercore.elf
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/cpu.cpp
+hsave_init
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/main.cpp
+ap_hsave_init
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/main.cpp
+bootmsg_non_qaf
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/main.cpp
+show_crypt_credit
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/main.cpp
+debug_data
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/debug_fs.cpp
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/page_pool.cpp
+reserve_iommu
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/page_pool.cpp
+key_setup
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/encryption_key.cpp
+duration_file
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/exec_duration.cpp
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/exit_log.cpp
+ap_exitlog
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/exit_log.cpp
+ivm_buffer
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/ivm_buffer.cpp
+ivm_history
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/ivm_history.cpp
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/msg_output.cpp
+ap_runlog
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/msg_output.cpp
+change_log
+_D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/msg_output.cpp
+histogram
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/pmc_histogram.cpp
+apic_init
+D:/PSDEV/jenkins/workspace/ppr-hv/src/drivers/apic.cpp
+D:/PSDEV/jenkins/workspace/ppr-hv/src/drivers/fcram.cpp
+pci_init
+D:/PSDEV/jenkins/workspace/ppr-hv/src/drivers/pci.cpp
+pci_print
+D:/PSDEV/jenkins/workspace/ppr-hv/src/drivers/pci.cpp
+pci_nbio
+D:/PSDEV/jenkins/workspace/ppr-hv/src/drivers/psp.cpp
+D:/PSDEV/jenkins/workspace/ppr-hv/src/drivers/psp.cpp
+`D:/PSDEV/jenkins/workspace/ppr-hv/src/svm/vm.cpp
+ap_launch
+`D:/PSDEV/jenkins/workspace/ppr-hv/src/svm/vm.cpp
+primary_memory
+D:/PSDEV/jenkins/workspace/ppr-hv/src/gameos/gameos.cpp
+primary_rdpru
+D:/PSDEV/jenkins/workspace/ppr-hv/src/gameos/gameos.cpp
+init_primary
+@D:/PSDEV/jenkins/workspace/ppr-hv/src/gameos/gameos.cpp
+virtualize
+PD:/PSDEV/jenkins/workspace/ppr-hv/src/gameos/gameos.cpp
+ap_virtualize
+PD:/PSDEV/jenkins/workspace/ppr-hv/src/gameos/gameos.cpp
+gameos_msr
+D:/PSDEV/jenkins/workspace/ppr-hv/src/gameos/msr.cpp
+primary_io
+D:/PSDEV/jenkins/workspace/ppr-hv/src/gameos/io.cpp
+D:/PSDEV/jenkins/workspace/ppr-hv/src/ivm/ivm.cpp
+init_ivm
+@D:/PSDEV/jenkins/workspace/ppr-hv/src/ivm/ivm.cpp
+bench_ivm
+PD:/PSDEV/jenkins/workspace/ppr-hv/src/ivm/ivm.cpp
+ap_bench_ivm
+PD:/PSDEV/jenkins/workspace/ppr-hv/src/ivm/ivm.cpp
+D:/PSDEV/jenkins/workspace/ppr-hv/src/ivm/msr.cpp
+.init_bsp
+.init_ap
+.rela.dyn
+.ro_stack_chk_guard
+.dynamic
+.shstrtab
+2022/08/24 04:07
+        PS Hypervisor
++H%02d: [INFO]   IVM text segment = %p
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/lock.cpp
++H%02d: [WARN] Current CR0 = 0x%016lx, new value at gpr[%lu] = 0x%016lx which is illegal. Abort (rip=0x%016lx).
++H%02d: [WARN] RIP %08llX Read from MSR 0x%08llX intercepted!
+CR0_READ
+CR2_WRITE
+CR4_WRITE_TRAP
++SS | Caused by shadow stack
+  SYSENTER_EIP = %p
+  GHCB = %llx
+  RBP = %llx
+DISABLE_STARTUP_MP
++H%02d: [WARN] unknown VMMCALL 0x%lx
++H%02d: [INFO] Map TMR #%02d memory region for IOMMU: %p-%p, 0x%lx
++H%02d: [INFO] devid 0x%x (MP4) is requested
++H%02d: ERROR(%s:%d) core id mismatch
++H%02d: ERROR(%s:%d) null vc ptr
++H%02d: [WARN] PPR-> BIOS_ERROR [rd_ff88]
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/page_pool.cpp
++H%02d: [WARN] wr_MSR_CHECK[%x] guest tried to change to %p from %p
+EXCP17_AC
+IDTR_READ
+For more detail, see APM vol.2 15.25.7
++H%02d: [DEBUG] KHV: %d[%s] (RAX=%p) RET=%d
++H%02d: [INFO] skip map: %p - %p
++H%02d: [WARN] FPU state is not saved for vm %d core %d
++H%02d: [INFO] Take internal NMI
++H%02d: [WARN] VMEXIT HANDLE RET=%d. Exit = (0x%lx) [0x%lx, 0x%lx]
+94ccc644e565bd118c75467634983910a1de3558
+          HV_BUILD_BRANCH:   %s
++H%02d: ERROR(%s:%d) invalid args to map_memory
+DR2_READ
+EXCP10_TS
+EXCP18_MC
+CR13_WRITE_TRAP
+AVIC_NOACCEL
++ID | Access was a code read
+  LSTAR = %p
+IOMMU_CHECK_CMD_COMPLETION
++H%02d: [WARN] TMR #%02d is already set.
++H%02d: [INFO] IOMMU: device %2d: iommu_dte_ptr=%p-%p
++H%02d: ERROR(%s:%d) misaligned tail
++H%02d: [DEBUG] set RIP: %p (previous: %p, nRIP: %p)
++H%02d: [INFO] RO region is encrypted
++H%02d: ERROR(%s:%d) failed to allocate save area
++H%02d: [INFO] [INIT] %s (%x)
++H%02d: ERROR(%s:%d) invalid args to map_memory (virt=%p phys=%p sz=%lx)
++H%02d: [INFO] PSP comm: scratch = %p, ret = 0x%x, status = 0x%x
++H%02d: [INFO] PSP BAR is not enabled
++H%02d: [WARN] %p Intercepted IoWrite(0x%08X, 0x%08X) width=%d, no handler
++P  | Present
+  LDTR.limit = %llx
+  IO_MAP  = %p
+  R12  = %llx
+IOMMU_CHECK_EVLOG_REGS
+GET_TMR_VIOLATION_ERROR
+FLUSH_PMC_COUNTERS
++H%02d: [WARN] TMR set: Failed to unmap TMR #%02d memory region for default IOMMU: %d
++H%02d: [INFO] IOMMU: unexpected eventlog length.
++H%02d: ERROR(%s:%d) fail to map iommu identical for default devices
++H%02d: [WARN] NPT load returned %d
++H%02d: [WARN] IVM ASID = %d
+DESKTOP-HVWIN01;DESKTOP-HVWIN01
++H%02d: [DEBUG] [INIT] %lx
+DR10_WRITE
+EXCP8_DF
+IDTR_WRITE
+  EVENT_INJ = %p
+IOMMU_UNBIND_PASID
++H%02d: ERROR(%s:%d) invalid ASID
++H%02d: [DEBUG] Virtualize core %d: (rip, rsp, cr3) = (%p, %p, %p)
++H%02d: [WARN] invalid SEV mode type: %d
++H%02d: [INFO] IVM RO segment size is 0x%llx
++H%02d: [SBUG](%s:%d) out of range index
++H%02d: [WARN] ..invalid level3 %p
++H%02d: [WARN] VMEXIT: invalid exitinfo for cr0 (0x%016lx)
+CR9_READ
+DR8_READ
+DR8_WRITE
+TASK_SWITCH
++US | Access was user or MMU
++H%02d: [INFO] IOMMU: tail pointer is illegal.
++H%02d: [INFO] %s can't stop CB. SR:0x%016lx retry:%d
++H%02d: ERROR(%s:%d) mmio base null
+hv_iommu_init_hv_hw
+D:/PSDEV/jenkins/workspace/ppr-hv/src/svm/vmcb.cpp
++H%02d: [INFO] [IVM %02d]: %x
+          HV_BUILD_DATE:     %s
+          HV_BUILD_REVISION: %s
++H%02d: [INFO]   HV_BASE        = %p, HV_END       = %p
++H%02d: [INFO] insufficient size fo unmap this 1GB leaf: sz = %d(0x%x). data = 0x%08lx
++H%02d: WARN LEGACY MAP %p -> %p ATTR %x
++H%02d: [INFO] Creating IVM crash dump...
++H%02d: [DEBUG] MSR_R %x %p
+CR1_READ
+CR3_READ
+DR4_WRITE
+DR13_WRITE
+SHUTDOWN
+EFER_WRITE_TRAP
+  G_PAT = %llx
+  MSR_MAP = %p
+  NESTED_CR3 = %llx
++H%02d: [INFO] failed to send NMI to core %d
++H%02d: [INFO] map low prio: %p - %p
++H%02d: ERROR(%s:%d) fail to map iommu identical for mp4
++H%02d: ERROR(%s:%d) no vm
++H%02d: [DEBUG] rd_c00 %04x = %02x
++H%02d: __stack_chk_fail
++H%02d: [WARN] uninitialized init entry! %s.
++H%02d: [INFO] 0x%x pages, i = 0x%x, this->size = 0x%x, count = 0x%x
++H%02d: [DEBUG] mempool (%.5s): %d pages allocated. Total usage: %d / %d
++H%02d: [INFO] wr_VM_CR %llx..dropped
++H%02d: [DEBUG] MSR_W %x %p
+CR8_WRITE
+CR9_WRITE
+EXCP5_BOUNDS
+CR7_WRITE_TRAP
+-RW | Access was not write or guest PT walk
+  CPL = %x
+NPT hole
+to null address
++H%02d: [DEBUG] BIOS ====> %08x
++H%02d: [DEBUG] IO_R %04x %x:%d
+CR6_WRITE
+CR15_WRITE
+GDTR_READ
+MWAIT_CONDITIONAL
+CR12_WRITE_TRAP
+CR15_WRITE_TRAP
+low priority (identical)
++H%02d: [INFO] map null: %p - %p to 0
++H%02d: [WARN] Cancel IVM execution after error
+Starting Hypervisor...
++H%02d: [INFO] page table %p is going to be dumped:
++H%02d: [DEBUG] IOMMU: %d pages are newly allocated for a mapping
++H%02d: [DEBUG] MAP_PAGES %p   virt %p phys %p sz %p %04x
+DR6_READ
+TR_WRITE
+FERR_FREEZE
+CR2_WRITE_TRAP
++37 | The page was a supurvisor shadow stack in the leaf of nPT
+  RAX = %llx
+  RSP = %llx
+  AVIC_APIC_BAR = %llx
+identical map
++H%02d: [INFO] map direct: %p - %p
++H%02d: [INFO] %s can't stop CB3. SR:0x%016lx retry:%d
++H%02d: [WARN] Switch memory layout for GameOS
++H%02d: [WARN] BAD_RD_RTC %d
++H%02d: [INFO] IVM will be running on SEV / SEV_ES mode
++H%02d: [INFO] IVM SEV-ES initialization run %d
++H%02d: [WARN] LV4 %p ..invalid
++H%02d: [INFO] CONFIG_HISTOGRAM: offset %d step %d
++H%02d: [INFO] PSP BAR is not locked
++H%02d: [INFO] PSP BAR seems legit: 0x%lx
+EXCP3_BP
+EXCP29_VC
+  INSN_BYTES:
+%s sel=%04x attrib=%04x base=%p lim=%p
+  GDTR.limit = %llx
+  RIP = %llx
+  AVIC_BACKING_PAGE = %llx
+  INTERCEPT_CR (R:W) %04x:%04x
+SET_HOST_PERFCTL
++H%02d: [INFO] TMR #%02d is going to be unset
++H%02d: [INFO] TMR memory range check for [%p - %p) (map) (perm = %d)
++H%02d: [INFO]    skip: [%p - %p) (remain mapped, allow_bmp = 0x%08x)
++H%02d: [INFO] map target: %p - %p to %p
++H%02d: [WARN] IVM error: Exit code is %d (0x%llx)
++H%02d: [WARN] Failed to init GameVM: %d
++H%02d: [WARN] BAD_RD %d
++H%02d: [WARN] IVM vmgexit check failed: %d
++H%02d: [INFO]   ASLR_SEED = (0x%016llx, 0x%016llx)
++H%02d: [WARN] Can't handle this level %d here.
++H%02d: [WARN] Can't handle this level %d to split.
++H%02d: [DEBUG] start = %p, cr3 = %p at core %d
++H%02d: [DEBUG] start = %p, cr3 = %p
+CR1_WRITE
+DR0_WRITE
+CR0_SEL_WRITE
+CR8_WRITE_TRAP
+  LDTR.sel = %04x
+  RFLAGS = %llx
+  AVIC_LOGICAL_TABLE = %llx
+VMCLOSURE_INVOCATION
++H%02d: [DEBUG] tmr_violation={config=%p, status=%p, synd=%p, addr=%p}
++H%02d: [INFO] map request returned ALREADY_MAPPED
++H%02d: ERROR(%s:%d) handle sev-es
++H%02d: [INFO] VMEXIT: %08lx
++H%02d: [WARN] ASID is 0. IVM is not encrypted.
+  %s, %s
++H%02d: [SBUG](%s:%d) invalid arg (%d > %d)
++H%02d: ERROR(%s:%d) failed too alloc initial level4 entry
++H%02d: [WARN] RIP %08llX Write to MSR 0x%08llX with value %08llX intercepted!
+DR1_READ
+DR9_READ
+DR10_READ
+CR5_WRITE_TRAP
+-US | Access was supervisor
+--WRMSR %08x %p
++H%02d: [WARN] TMR #%02d flags bit 0 is still set
+not initialized
+a target address specified
+hv_iommu_stop_command_buffers
++H%02d: [DEBUG] rd_RTC %02x = %02x
++H%02d: [WARN] BAD_RD_FFFF %d
++H%02d: [DEBUG] CPUID %p(%p), eax:%x, ebx:%x, ecx:%x, edx:%x
++H%02d: [WARN] IVM exit code is %d, [0x%llx, 0x%llx]
+    *********************************************************
++H%02d: [INFO]   virt: fcram = %p, cpddr = %p, uart = %p, smc = %p, 
++H%02d: [WARN] ..invalid level2 %p
++H%02d: ERROR(%s:%d) invalid page %p
+%09llx -> %09llx (%s) 
+CR12_WRITE
+DR0_READ
+CR9_WRITE_TRAP
++32 | Occurred while translating the guest's finnal PA
+--%s%s ADDR=%x VAL_SZ=%x
+  CR0 = %llx
+  SYSENTER_ESP = %p
+  CR4 = %llx
+  AVIC_ENABLE = %llx
+  RSI = %llx
+IOMMU_READ_DEVICE_TABLE
++H%02d: [INFO] Map TMR #%02d memory region for CCM: %p-%p, 0x%lx
++H%02d: [WARN] TMR unset: Failed to map TMR #%02d memory region for MP4: %d
++H%02d: [INFO] IOMMU: command_buffer=%p-%p(%d), dte=%p-%p
++H%02d: [WARN] IVM error code %d
++H%02d: [INFO] sk_param spa = %p
++H%02d: [WARN] HV-IVM parameter address is not provieded.
++H%02d: ERROR(%s:%d) failed to allocate msr map pages
++H%02d: [DEBUG] %x
++H%02d: ERROR(%s:%d) alloc request failed (%x pages, i = %x, this->size = %x, count = %x)
++H%02d: ERROR(%s:%d) null table
+hy.debug
++H%02d: [WARN] PSP shared memory connection failed (%d)
++H%02d: ERROR(%s:%d) invalid %s %p
+CR11_READ
+CR13_READ
+DR13_READ
+DR11_WRITE
+  IDTR.base = %llx
+  SYSENTER_CS = %p
+  VMSA_ES = %p
+  RDI = %llx
+STARTUP_MP
++H%02d: [WARN] mapping [%p - %p) has retcode %d
++H%02d: [INFO] TMR memory range check for [%p - %p) (unmap)
++H%02d: ERROR(%s:%d) out of range guest
++H%02d: [INFO] memmap_rw:  D:/PSDEV/jenkins/workspace/ppr-hv/src/svm/vm.cpp:%d|(%p, +0x%llx)
++H%02d: [INFO]   BIOSARGS={sz=%d, sig=%c%c%c%c, kernel=%p-%p, mp4_tmr=%p-%p, iommu=%p-%p, flags=%p, qaf=%02x%02x%02x%02x, fcram=%p}
+CR14_READ
+EXCP14_PF
+EXCP30_SX
+CR1_WRITE_TRAP
+  GDTR.base = %llx
+  RBX = %llx
++H%02d: ERROR(%s:%d) sc->lock: null
++H%02d: [INFO] %016p
++H%02d: [WARN] Get sector failed at fs_chunk_writer::create. (%d)
+D:/PSDEV/jenkins/workspace/ppr-hv/src/emul/msr.cpp
++H%02d: [INFO] relocate APIC_BASE
+DR3_READ
+DR14_READ
+CR3_WRITE_TRAP
+FLUSH_HV_COUNTERS
++H%02d: [WARN] BAD_WR_RTC %d
++H%02d: [WARN] BAD_WR_PPR80 %d
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/main.cpp
++H%02d: [INFO]   HV-IVM buffer = %p
++H%02d: [INFO] device [%xh:%xh] is found at %d:%d.%d
++H%02d: [INFO] MP4: %04d:%02d.%1d
++H%02d: [DEBUG] CR4: 0x%016lx -> 0x%016lx
++H%02d: [WARN] Current CR4 = 0x%016lx, new value at gpr[%lu] = 0x%016lx which is illegal. Abort (rip=0x%016lx).
++H%02d: [DEBUG] IO_W %04x %x:%d
+CR15_READ
+CR11_WRITE_TRAP
++33 | Occurred while translating the guest PT
+  CR2 = %llx
+  AVIC_PHYSICAL_TABLE = %llx
+  INTERCEPT_DR (R:W) %04x:%04x
+================================================================
++H%02d: ERROR(%s:%d) SEV mode error
++H%02d: [DEBUG] #CPUID exit
+D:/PSDEV/jenkins/workspace/ppr-hv/src/ivm/msr.cpp
+          HV_BUILD_HOST:     %s
++H%02d: [INFO] insufficient size fo unmap this 2MB leaf: sz = %d(0x%x). data = 0x%08lx
+0123456789abcdef
++H%02d: [WARN] LMSW instruction is not supported
+DR5_WRITE
+EXCP6_UD
+unknown MSR state
+  LDTR.base = %llx
+SET_OBSOLETE_1
++H%02d: [INFO] Map TMR #%02d memory region for MP4: %p-%p, 0x%lx
+D:/PSDEV/jenkins/workspace/ppr-hv/src/svm/vm.cpp
++H%02d: [WARN] PPR->io_rd_80
++H%02d: [WARN] PPR-> [wr_ff88]
++H%02d: [WARN] no inspection
++H%02d: [INFO] [IVM %02d] head = %d, tail = %d
+hy.crash
++H%02d: [INFO] IVM crash dump notification to SK: ret code = %d, dump SPA = %p
+CR11_WRITE
+DR12_WRITE
+EXCP0_DIV0
+EXCP11_NP
+LDTR_READ
+CR0_WRITE_TRAP
+CR14_WRITE_TRAP
++RSV| Corresponding NPT entry has RSV bits
+  CR3 = %llx
+  GENERAL_INTERCEPTS = %llx
+  R15  = %llx
++H%02d: [WARN] TMR request is overlapping
+D:/PSDEV/jenkins/workspace/ppr-hv/src/gameos/msr.cpp
++H%02d: [WARN] VMSA is not set. Non-encrypted IVM setup is aborted.
++H%02d: [INFO] IVM SEV-ES first run %d
++H%02d: [WARN] RO segment permission change failed with %d, %p+0x%llx
+rsp: %016llx, cr0: %016llx, cr2: %016llx, cr3: %016llx, cr4: %016llx, rip: %016llx
+rax: %016llx, rbx: %016llx, rcx: %016llx, rdx: %016llx, rsi: %016llx, rdi: %016llx
++H%02d: hypervisor aborted (code %d). Inject #SX and continue...
++H%02d: [SBUG](%s:%d) null
+ | REM %p
++H%02d: [WARN] VMEXIT: invalid exitinfo for cr4 (0x%016lx)
++H%02d: [WARN] Intercepted IoRead(0x%08X) width=%d, no handler
+CR3_WRITE
+DR2_WRITE
+DR6_WRITE
+DR9_WRITE
+DR14_WRITE
+EXCP12_SS
+EXCP19_XF
+-P  | Not present
+--RDMSR %08x
++H%02d: [INFO] TMR #%02d is going to be set, perm = %d [%p - %p)
++H%02d: [WARN] TMR unset: Failed to map TMR #%02d memory region for default IOMMU: %d
++H%02d: [INFO]  not found
++H%02d: [WARN] .. unexpected width %d
++H%02d: [WARN] Hypervisor failed to handle VMEXIT from VM (ASID=%d) with code %d
++H%02d: [INFO] VMGEXIT: IVM GHCB=%p, (rax, rbx, rcx) = (0x%llx, 0x%llx, 0x%llx)
++H%02d: [WARN] mailbox returned %d.
++H%02d: [SBUG](%s:%d) already locked!: %p
++H%02d: [DEBUG] nPT: %d pages are newly allocated for a mapping
++H%02d: [INFO] memmap:     D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/ivm_buffer.cpp:%d|(%p, +0x%llx)
+0123456789ABCDEF
++H%02d: [INFO] PSP test message: ret = 0x%x, status = 0x%x, val = 0x%x
+CR4_READ
+CR10_READ
+CR0_WRITE
+CR5_WRITE
+DR7_READ
+CR10_WRITE_TRAP
+  SFMASK = %p
+  CONTROL2 = %llx
++H%02d: [INFO] x.start=%p, x.end=%p, x.type=%d, x.config=%s
++H%02d: [INFO]   unmap: [%p - %p)
++H%02d: [INFO] IOMMU: new tail is out of bound
++H%02d: [INFO] %s can't stop CB2. SR:0x%016lx retry:%d
++H%02d: ERROR(%s:%d) failed to allocate vmcvb
++H%02d: ERROR(%s:%d) guest hasn't seen alloc
++H%02d: [DEBUG] cur->%x
+[INIT] error at %s
++H%02d: [INFO] Writing IVM crash dump...
++H%02d: ERROR(%s:%d) failed to allocate primary io pages
+DR11_READ
+DR1_WRITE
+EXCP2_NMI
+  R8  = %llx
+  R9  = %llx
+IOMMU_ENABLE_DEVICE
++H%02d: [INFO] map_memory_region: %p->%p, len = %d...
++H%02d: [INFO]  found: type = %d, config = %d, start = %p
++H%02d: [INFO]    skip: [%p - %p) (deny_bmp = 0x%08lx)
++H%02d: [INFO] PSP: %04d:%02d.%1d
++H%02d: [INFO] PSP at %p is ready
+CR2_READ
+CR6_READ
+CR13_WRITE
+  nRIP = %llx
+SET_NPT_TMR_HOLING
+CONFIG_HISTOGRAM
++H%02d: ERROR(%s:%d) guest already init
++H%02d: [INFO] memmap:     D:/PSDEV/jenkins/workspace/ppr-hv/src/ivm/ivm.cpp:%d|(%p, +0x%llx)
++H%02d: [WARN] IVM ringbuffer is not provided
+vec=0x%016llx, code=0x%016llx
++H%02d: [SBUG](%s:%d) nullptr
++H%02d: ERROR(%s:%d) level4 entry set!
+..%d entries
++H%02d: [INFO] Guest MSR::APIC value is 0x%08x
+CR14_WRITE
+-RSV| Corresponding NPT entry does't have RSV bits
+-ID | Access was not a code read
+-SS | Not caused by shadow stack
+  R10  = %llx
+CORE%d :
+SET_CPUID_PS4
++H%02d: [WARN] TMR set: Failed to set TMR #%02d memory region for CCM: %d
++H%02d: [WARN] TMR set: Failed to unmap TMR #%02d memory region for MP4: %d
++H%02d: [INFO] TMR #%02d current config: [%p - %p) [perm: %d]
++H%02d: [INFO] IVM text = %p->%p
+%016llx: 
++H%02d: [INFO]   page_pool = %p + %p (+ %p)
++H%02d: [INFO] memmap_mmio:D:/PSDEV/jenkins/workspace/ppr-hv/src/drivers/psp.cpp:%d|(%p, +0x%llx)
+CR10_WRITE
+EXCP1_DBG
+EXCP4_OVF
+EXCP16_MF
+  TR.sel = %llx
+  EFER = %llx
+  INT_CTRL1 = %llx
+  R11  = %llx
+  R13  = %llx
+EXIT_INFO:
++H%02d: ERROR(%s:%d) no vmcb
++H%02d: [WARN] IVM tsc: start_tsc = 0x%llx, current_tsc = 0x%llx.
++H%02d: [INFO] IVM will be running on SEV_ES mode
++H%02d: [INFO] memmap_rw:  D:/PSDEV/jenkins/workspace/ppr-hv/src/ivm/ivm.cpp:%d|(%p, +0x%llx)
++H%02d: [WARN] null ptr
+CR5_READ
+DR3_WRITE
+AVIC_INCOMPLETE_IPI
+  NESTED_CTRL = %llx
+  R14  = %llx
+IOMMU_BIND_PASID
++H%02d: [DEBUG] wr_RTC %02x = %02x
++H%02d: [DEBUG] wr_c00 %04x = %02x
+build_minimal_conf.in
++H%02d: [INFO]   IVM logging region = %p (+0x%llx)
++H%02d: [WARN] Failed to get child entry
++H%02d: [WARN] overlap check fail: id = %d, q.out = 0x%lx, overlap_ok = 0x%lx
+CR12_READ
+CR4_WRITE
+DR5_READ
+DR15_READ
+EXCP13_GPF
+GDTR_WRITE
+LDTR_WRITE
+SET_CPUID_PPR
++H%02d: [DEBUG] cr0, 2, 4, efer = %p, %p, %p, %p
++H%02d: [WARN] BAD_WR %d
++H%02d: [INFO] IVM ro = %p->%p
++H%02d: [INFO] bitmap %p usage:
++H%02d: [DEBUG] MAP_UNCACHED %p -> %p %p
++H%02d: [INFO] %d devices found.
++H%02d: [INFO] PSP shared mem: addr = %p, mtxId = 0x%x, mtxVal = 0x%x
+CR7_WRITE
+DR12_READ
+  IDTR.limit = %llx
+  KERNEL_GS_BASE = %p
+  NUM_BYTES = %d
+VMMCALL_HV_???
++H%02d: [INFO]     map: [%p - %p) (allow_bmp = 0x%08lx)
++H%02d: [WARN] VMSA address is not provided.
++H%02d: [WARN] RO region is not encrypted
+          CONFIG FILE:       %s
++H%02d: [INFO]   HV_REGION_BASE = %p, HV_REGION_END= %p
+DR15_WRITE
+EXCP7_NM
+NPF EXITINFO1 0x%llx decode: 
+IOMMU_SET_GUEST_BUFFERS
++H%02d: [INFO] send NMI to %d
++H%02d: ERROR(%s:%d) no save state pointer! sev_es=%d
++H%02d: [DEBUG] IO_RD 0xffff %p
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/paging.cpp
+CR8_READ
+CR6_WRITE_TRAP
+VMEXIT[%s] ASID=%2x [%x:%p:%p:%p] RIP=%p RAX=%p RSP=%p
++RW | Access was write or guest PT walk
+  TR.base = %llx
+  EXIT_CODE = %llx %llx %llx %llx
+  GUEST_ASID = %llx
+  INTERCEPT_EXCEPTIONS %08x
+  RCX = %llx
+  RDX = %llx
+UNSET_NPT_TMR_HOLING
+CLEAR_HV_COUNTERS
++H%02d: [WARN] TMR unset: Failed to map TMR #%02d memory region: %d
++H%02d: [SBUG](%s:%d)  we dont' own lock %p
++H%02d: ERROR(%s:%d) null ptr
++H%02d: [INFO] TMR #%02d perm 0x%x: [%p, %p)
+D:/PSDEV/jenkins/workspace/ppr-hv/src/emul/io.cpp
+CR7_READ
+DR4_READ
+DR7_WRITE
+EXCP9_COP
+  TR.limit = %llx
+  INT_CTRL2 = %llx
+D:/PSDEV/jenkins/workspace/ppr-hv/src/svm/iommu.cpp
++H%02d: [INFO] Target is in development mode. Permit RDPRU
+A quick brown fox jumped over the lazy dogs
+AuthcAMDenti
+AuthcAMDenti
+DG1305SML87IB   
+                
+               
+hypercore
+d:/PSDEV/jenkins/workspace/ppr-hv/build/src/hypercore.elf
+{HVdata}
+{HVdata}
+{HVdata}
+{HVdata}
+{HVdata}
+{HVdata}
+{HVdata}
+{HVdata}
+{HVdata}
+{HVdata}
+{HVdata}
+{HVdata}
+{HVdata}
+{HVdata}
+{HVdata}
+{HVdata}
+{HVdata}b
+{HVdata}
+{HVdata}
+{HVdata}	
+il)) RET=0
+{HVdata}	
+{HVdata}
+X=(nil)) RET=0
+{HVdata}
+{HVdata}
+{HVdata}
+{HVdata}
+{HVdata}
+(nil)) RET=0
+{HVdata}
+{HVdata}
+X=(nil)) RET=0
+{HVdata}
+{HVdata}
+{HVdata}
+{HVdata}
+: [DEBUG] KHV: 10[IOMMU_CHECK_CMD_COMPLETION] (RAX=(nil)) RE
+: [DEBUG] KHV: 10[IOMMU_CHECK_CMD_COMPLETION] (RAX=(nil)) RE
+: [DEBUG] KHV: 10[IOMMU_CHECK_CMD_COMPLETION] (RAX=(nil)) RE
++H03: [DEBUG] CR4: 0x0000000000340e60 -> 0x0000000000340ee0
+: [DEBUG] KHV: 10[IOMMU_CHECK_CMD_COMPLETION] (RAX=(nil)) RE
++H05: [DEBUG] CR4: 0x0000000000340e60 -> 0x0000000000340ee0
+: [DEBUG] KHV: 10[IOMMU_CHECK_CMD_COMPLETION] (RAX=(nil)) RE
++H07: [DEBUG] CR4: 0x0000000000340e60 -> 0x0000000000340ee0
++H08: [DEBUG] CR4: 0x0000000000340e60 -> 0x0000000000340ee0
+: [DEBUG] KHV: 10[IOMMU_CHECK_CMD_COMPLETION] (RAX=(nil)) RE
++H10: [DEBUG] CR4: 0x0000000000340e60 -> 0x0000000000340ee0
+: [DEBUG] KHV: 10[IOMMU_CHECK_CMD_COMPLETION] (RAX=(nil)) RE
++H12: [DEBUG] CR4: 0x0000000000340e60 -> 0x0000000000340ee0
+: [DEBUG] KHV: 10[IOMMU_CHECK_CMD_COMPLETION] (RAX=(nil)) RE
++H14: [DEBUG] CR4: 0x0000000000340e60 -> 0x0000000000340ee0
+: [DEBUG] KHV: 10[IOMMU_CHECK_CMD_COMPLETION] (RAX=(nil)) RE
+hy.debug
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/cpu.cpp
+hsave_init
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/main.cpp
+ap_hsave_init
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/main.cpp
+bootmsg_non_qaf
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/main.cpp
+show_crypt_credit
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/main.cpp
+debug_data
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/debug_fs.cpp
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/page_pool.cpp
+reserve_iommu
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/page_pool.cpp
+key_setup
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/encryption_key.cpp
+duration_file
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/exec_duration.cpp
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/exit_log.cpp
+ap_exitlog
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/exit_log.cpp
+ivm_buffer
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/ivm_buffer.cpp
+ivm_history
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/ivm_history.cpp
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/msg_output.cpp
+ap_runlog
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/msg_output.cpp
+change_log
+_D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/msg_output.cpp
+histogram
+D:/PSDEV/jenkins/workspace/ppr-hv/src/sys/files/pmc_histogram.cpp
+apic_init
+D:/PSDEV/jenkins/workspace/ppr-hv/src/drivers/apic.cpp
+D:/PSDEV/jenkins/workspace/ppr-hv/src/drivers/fcram.cpp
+pci_init
+D:/PSDEV/jenkins/workspace/ppr-hv/src/drivers/pci.cpp
+pci_print
+D:/PSDEV/jenkins/workspace/ppr-hv/src/drivers/pci.cpp
+pci_nbio
+D:/PSDEV/jenkins/workspace/ppr-hv/src/drivers/psp.cpp
+D:/PSDEV/jenkins/workspace/ppr-hv/src/drivers/psp.cpp
+`D:/PSDEV/jenkins/workspace/ppr-hv/src/svm/vm.cpp
+ap_launch
+`D:/PSDEV/jenkins/workspace/ppr-hv/src/svm/vm.cpp
+primary_memory
+D:/PSDEV/jenkins/workspace/ppr-hv/src/gameos/gameos.cpp
+primary_rdpru
+D:/PSDEV/jenkins/workspace/ppr-hv/src/gameos/gameos.cpp
+init_primary
+@D:/PSDEV/jenkins/workspace/ppr-hv/src/gameos/gameos.cpp
+virtualize
+PD:/PSDEV/jenkins/workspace/ppr-hv/src/gameos/gameos.cpp
+ap_virtualize
+PD:/PSDEV/jenkins/workspace/ppr-hv/src/gameos/gameos.cpp
+gameos_msr
+D:/PSDEV/jenkins/workspace/ppr-hv/src/gameos/msr.cpp
+primary_io
+D:/PSDEV/jenkins/workspace/ppr-hv/src/gameos/io.cpp
+D:/PSDEV/jenkins/workspace/ppr-hv/src/ivm/ivm.cpp
+init_ivm
+@D:/PSDEV/jenkins/workspace/ppr-hv/src/ivm/ivm.cpp
+bench_ivm
+PD:/PSDEV/jenkins/workspace/ppr-hv/src/ivm/ivm.cpp
+ap_bench_ivm
+PD:/PSDEV/jenkins/workspace/ppr-hv/src/ivm/ivm.cpp
+D:/PSDEV/jenkins/workspace/ppr-hv/src/ivm/msr.cpp

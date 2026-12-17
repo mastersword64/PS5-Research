@@ -1,0 +1,103 @@
+<svg width="100%" viewBox="0 0 680 720" xmlns="http://www.w3.org/2000/svg">
+<title>PS5 PSP shared memory map</title>
+<desc>Map of PSP shared memory pages discovered through HV mailbox exploration on PS5 FW 6.02. Shows 5 readable shared pages in HV BSS, PSP MMIO location, and protection status.</desc>
+<style>
+  text { font-family: monospace; }
+  .title { font-size: 16px; font-weight: bold; fill: #333; }
+  .subtitle { font-size: 12px; fill: #666; }
+  .label { font-size: 13px; fill: #333; }
+  .label-sm { font-size: 11px; fill: #555; }
+  .box-safe { fill: #E1F5EE; stroke: #0F6E56; stroke-width: 0.5; }
+  .box-danger { fill: #FCEBEB; stroke: #A32D2D; stroke-width: 0.5; }
+  .box-mailbox { fill: #EEEDFE; stroke: #534AB7; stroke-width: 0.5; }
+  .box-neutral { fill: #F1EFE8; stroke: #5F5E5A; stroke-width: 0.5; }
+  .box-warn { fill: #FAEEDA; stroke: #854F0B; stroke-width: 0.5; }
+  .box-container { fill: #F8F8F5; stroke: #888; stroke-width: 0.5; }
+  .text-safe { fill: #085041; }
+  .text-danger { fill: #791F1F; }
+  .text-mailbox { fill: #3C3489; }
+  .text-neutral { fill: #444441; }
+  .text-warn { fill: #633806; }
+  .finding { font-size: 12px; fill: #333; }
+</style>
+
+<!-- Title -->
+<text class="title" x="340" y="28" text-anchor="middle">PSP area in HV BSS (ELF VA 0x62a241a0)</text>
+<text class="subtitle" x="340" y="46" text-anchor="middle">6 DMAP pointers + 2 code pointers + PSP MMIO base</text>
+
+<!-- Main container -->
+<rect class="box-container" x="40" y="60" width="600" height="400" rx="12"/>
+
+<!-- Page C - HPSM Mailbox -->
+<rect class="box-mailbox" x="56" y="76" width="260" height="64" rx="6"/>
+<text class="label text-mailbox" x="186" y="96" text-anchor="middle" font-weight="bold">Page C: HPSM mailbox</text>
+<text class="label-sm text-mailbox" x="186" y="112" text-anchor="middle">PA 0x62A22000 — magic "HPSM"</text>
+<text class="label-sm text-mailbox" x="186" y="126" text-anchor="middle">Version 0x70000, cmd structs</text>
+
+<!-- Page D - Command buffer -->
+<rect class="box-mailbox" x="336" y="76" width="284" height="64" rx="6"/>
+<text class="label text-mailbox" x="478" y="96" text-anchor="middle" font-weight="bold">Page D: command buffer</text>
+<text class="label-sm text-mailbox" x="478" y="112" text-anchor="middle">PA 0x62A23000 — target PA 0x62800088</text>
+<text class="label-sm text-mailbox" x="478" y="126" text-anchor="middle">Size 0x1000, sentinel 0xAAAAAAAA</text>
+
+<!-- Arrow C→D -->
+<line x1="316" y1="108" x2="334" y2="108" stroke="#534AB7" stroke-width="1" marker-end="url(#arr)"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#534AB7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+<!-- Page A - Permission bitmap -->
+<rect class="box-warn" x="56" y="160" width="260" height="64" rx="6"/>
+<text class="label text-warn" x="186" y="180" text-anchor="middle" font-weight="bold">Page A: permission bitmap</text>
+<text class="label-sm text-warn" x="186" y="196" text-anchor="middle">PA 0x62A26000 — sparse restrictions</text>
+<text class="label-sm text-warn" x="186" y="210" text-anchor="middle">~15 bits cleared = blocked regions</text>
+
+<!-- Page B - Bitmap open -->
+<rect class="box-safe" x="336" y="160" width="130" height="52" rx="6"/>
+<text class="label text-safe" x="401" y="182" text-anchor="middle" font-weight="bold">Page B</text>
+<text class="label-sm text-safe" x="401" y="198" text-anchor="middle">All 0xFF (open)</text>
+
+<!-- Page F - Bitmap open -->
+<rect class="box-safe" x="486" y="160" width="134" height="52" rx="6"/>
+<text class="label text-safe" x="553" y="182" text-anchor="middle" font-weight="bold">Page F</text>
+<text class="label-sm text-safe" x="553" y="198" text-anchor="middle">All 0xFF (open)</text>
+
+<!-- PSP MMIO -->
+<rect class="box-danger" x="56" y="244" width="260" height="52" rx="6"/>
+<text class="label text-danger" x="186" y="264" text-anchor="middle" font-weight="bold">PSP MMIO registers</text>
+<text class="label-sm text-danger" x="186" y="280" text-anchor="middle">PA 0x638a2000, 16KB — CRASHES!</text>
+
+<!-- DMAP base -->
+<rect class="box-neutral" x="336" y="244" width="284" height="52" rx="6"/>
+<text class="label text-neutral" x="478" y="264" text-anchor="middle" font-weight="bold">HV DMAP base</text>
+<text class="label-sm text-neutral" x="478" y="280" text-anchor="middle">Changes every boot (not a page!)</text>
+
+<!-- Code pointers -->
+<rect class="box-neutral" x="56" y="316" width="260" height="40" rx="6"/>
+<text class="label text-neutral" x="186" y="340" text-anchor="middle" font-weight="bold">HV callback 1 (+0x18)</text>
+
+<rect class="box-neutral" x="336" y="316" width="284" height="40" rx="6"/>
+<text class="label text-neutral" x="478" y="340" text-anchor="middle" font-weight="bold">HV callback 2 (+0x58)</text>
+
+<!-- PSP flag -->
+<rect class="box-warn" x="56" y="376" width="564" height="40" rx="6"/>
+<text class="label text-warn" x="338" y="400" text-anchor="middle" font-weight="bold">PSP flag (+0x20) = 1 — PSP is active and monitoring</text>
+
+<!-- Protection legend -->
+<text class="title" x="40" y="490" text-anchor="start" font-size="14">Protection status discovered</text>
+
+<rect class="box-safe" x="40" y="504" width="290" height="44" rx="6"/>
+<text class="label text-safe" x="185" y="522" text-anchor="middle" font-weight="bold">Safe to read via DMAP</text>
+<text class="label-sm text-safe" x="185" y="538" text-anchor="middle">Pages A, B, C, D, F</text>
+
+<rect class="box-danger" x="350" y="504" width="290" height="44" rx="6"/>
+<text class="label text-danger" x="495" y="522" text-anchor="middle" font-weight="bold">Reading crashes system</text>
+<text class="label-sm text-danger" x="495" y="538" text-anchor="middle">PA 0x0, PA 0x638a2000 (MMIO)</text>
+
+<!-- Key findings -->
+<text class="title" x="40" y="584" text-anchor="start" font-size="14">Key findings</text>
+
+<rect x="40" y="598" width="600" height="100" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+<text class="finding text-mailbox" x="56" y="618">1. PSP mailbox uses "HPSM" magic — structured command protocol</text>
+<text class="finding text-mailbox" x="56" y="638">2. Command buffer targets PA 0x62800088 — HV ELF load base</text>
+<text class="finding text-mailbox" x="56" y="658">3. Permission bitmap A has ~15 blocked bits — PSP-restricted regions</text>
+<text class="finding text-mailbox" x="56" y="678">4. PSP MMIO at PA 0x638a2000 is hardware-protected (instant crash)</text>
+</svg>
